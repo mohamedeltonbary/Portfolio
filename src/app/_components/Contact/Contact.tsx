@@ -68,7 +68,7 @@ const ContactSection: React.FC = () => {
     setIsSubmitting(true);
 
     try {
-      // تم ربط اللينك الخاص بك هنا بنجاح
+      //  ربط اللينك 
       const response = await fetch("https://formspree.io/f/xlgzqqpe", {
         method: "POST",
         headers: {
@@ -105,7 +105,7 @@ const ContactSection: React.FC = () => {
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20">
-          {/* الناحية الشمال: الـ Form */}
+          {/* الناحية الشمال */}
           <motion.div
             initial={{ opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -174,7 +174,6 @@ const ContactSection: React.FC = () => {
             </form>
           </motion.div>
 
-          {/* الناحية اليمين: معلومات التواصل السريع */}
           <motion.div
             initial={{ opacity: 0, x: 30 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -198,7 +197,7 @@ const ContactSection: React.FC = () => {
               {
                 title: "LinkedIn",
                 value: "mohamedeltonbary",
-                link: "https://www.linkedin.com/in/mohamed-eltonbary/", // تقدر تعدل اليوزر هنا لو مختلف
+                link: "https://www.linkedin.com/in/mohamed-eltonbary/", 
                 icon: <LinkedinIcon />,
               },
             ].map((card, i) => (

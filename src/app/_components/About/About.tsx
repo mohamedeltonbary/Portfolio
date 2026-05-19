@@ -25,7 +25,7 @@ const About = () => {
         {/* Bento Grid */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           
-          {/* Card 1: Main Bio - واخد مساحة أكبر */}
+          {/* Card 1*/}
           <motion.div 
             initial={{ opacity: 0, scale: 0.95 }}
             whileInView={{ opacity: 1, scale: 1 }}
@@ -42,7 +42,7 @@ const About = () => {
             </p>
           </motion.div>
 
-          {/* Card 2: Education & Training */}
+          {/* Card 2 */}
           <motion.div 
             initial={{ opacity: 0, scale: 0.95 }}
             whileInView={{ opacity: 1, scale: 1 }}
@@ -64,7 +64,7 @@ const About = () => {
             </div>
           </motion.div>
 
-          {/* Card 3: Skills / Tech Stack */}
+          {/* Card 3 */}
           <motion.div 
             initial={{ opacity: 0, scale: 0.95 }}
             whileInView={{ opacity: 1, scale: 1 }}
@@ -82,7 +82,7 @@ const About = () => {
             </div>
           </motion.div>
 
-          {/* Card 4: Projects Context */}
+          {/* Card 4 */}
           <motion.div 
             initial={{ opacity: 0, scale: 0.95 }}
             whileInView={{ opacity: 1, scale: 1 }}

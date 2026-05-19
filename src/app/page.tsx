@@ -10,7 +10,7 @@ import ContactSection from "./_components/Contact/Contact";
 import Preloader from "./_components/Preloader/Preloader";
 
 export default function Home() {
-  // حالة بتحدد هل الموقع لسه بيحمل ولا خلص
+  // هنا هنشووف الموقع حمل ولا لسه
   const [isLoading, setIsLoading] = useState(true);
 
   return (
@@ -20,7 +20,6 @@ export default function Home() {
         {isLoading && <Preloader onComplete={() => setIsLoading(false)} />}
       </AnimatePresence>
 
-      {/* باقي أقسام الموقع بتظهر وتشتغل عادي أول ما التحميل يخلص */}
       {!isLoading && (
         <main className="bg-[#030712] min-h-screen">
           <Hero />

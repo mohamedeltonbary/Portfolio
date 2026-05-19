@@ -58,7 +58,7 @@ const ArrowIcon = () => (
 );
 
 const Hero = () => {
-  // تفعيل تأثير الكتابة التلقائية المتبدلة للمهارات
+  // هنا حته الكتابه اللى لوحدها دى
   const [text] = useTypewriter({
     words: [
       "Frontend Engineer",
@@ -77,7 +77,7 @@ const Hero = () => {
       id="hero"
       className="relative min-h-screen flex items-center justify-center pt-24 pb-12 overflow-hidden bg-[#030712]"
     >
-      {/* شبكة خلفية مع توهج احترافي (Grid Background) */}
+      {/* (Grid Background) */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#1f293710_1px,transparent_1px),linear-gradient(to_bottom,#1f293710_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)]" />
 
       {/* Background Ambient Glows */}
@@ -85,7 +85,7 @@ const Hero = () => {
       <div className="absolute bottom-1/4 right-1/4 w-[300px] h-[300px] bg-cyan-500/10 rounded-full blur-[130px] -z-10" />
 
       <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center relative z-10">
-        {/* Left Side: Content */}
+        {/* Left Side */}
         <motion.div
           initial={{ opacity: 0, x: -40 }}
           animate={{ opacity: 1, x: 0 }}
@@ -173,21 +173,20 @@ const Hero = () => {
           </motion.div>
         </motion.div>
 
-        {/* Right Side: Floating Image with Dynamic Tech Tag */}
-        {/* Right Side: Creative Drop-In & Floating Image */}
+        {/* Right Side */}
         <motion.div
           initial={{ opacity: 0, y: -800, scale: 0.3 }} // هتبدأ من فوق خالص بره الشاشة وصغيرة
           animate={{ opacity: 1, y: 0, scale: 1 }} // هتنزل لمكانها الطبيعي بالحجم الكامل
           transition={{
-            type: "spring", // نوع الحركة مرن زي السوستة
-            stiffness: 90, // قوة شد الحبل (كل ما زاد كل ما بقت أسرع)
-            damping: 12, // درجة الارتداد (الـ Bounce) عشان تتهز بشكل شيك ومريح للعين
+            type: "spring", 
+            stiffness: 90,
+            damping: 12, 
             duration: 1.5,
-            delay: 0.4, // مأخرينها تكة صغيرة عشان تظهر بعد ما نص الترحيب يفرش
+            delay: 0.4, 
           }}
           className="relative flex justify-center items-center"
         >
-          {/* حلقة التوهج الدائرية خلف الصورة */}
+          {/*  التوهج  خلف الصورة */}
           <div className="absolute w-[300px] h-[300px] md:w-[450px] md:h-[450px] bg-blue-500/20 rounded-full blur-[80px] animate-pulse" />
 
           {/* هنا بقا تأثير العوم اللانهائي بيشتغل تلقائي بعد ما الـ Drop-in يخلص */}
@@ -211,11 +210,11 @@ const Hero = () => {
               />
             </div>
 
-            {/* بطاقة تفاعلية عائمة تظهر المهارة الأساسية بجانب الصورة */}
+            {/* هنا انا عملت نيكست جنب الصوره كدا*/}
             <motion.div
               initial={{ opacity: 0, scale: 0 }}
               animate={{ opacity: 1, scale: 1 }}
-              transition={{ delay: 2, type: "spring" }} // بتفتح بـ Pop شيك بعد استقرار الصورة
+              transition={{ delay: 2, type: "spring" }} 
               className="absolute -bottom-2 -right-2 md:bottom-6 md:right-4 bg-[#0b1329]/90 backdrop-blur-md px-4 py-2.5 rounded-xl border border-white/10 shadow-2xl hidden sm:flex items-center gap-2"
             >
               <span className="w-2.5 h-2.5 bg-cyan-400 rounded-full animate-ping" />

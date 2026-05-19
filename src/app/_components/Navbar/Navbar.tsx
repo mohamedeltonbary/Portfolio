@@ -3,7 +3,7 @@
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X, ArrowDown } from "lucide-react"; // ضفنا ArrowDown للزرار
+import { Menu, X, ArrowDown } from "lucide-react"; 
 
 interface NavLink {
   label: string;
@@ -72,9 +72,9 @@ const Navbar = () => {
         {/* 3. زرار الـ Resume على اليمين (Desktop) */}
         <div className="hidden md:block">
           <motion.a
-            href="/Mohamed_Eltonbary_Frontend_Developer.top.pdf" // اسم الملف الصح بـ .pdf واحدة
+            href="/Mohamed_Eltonbary_Frontend_Developer.top.pdf" 
             target="_blank"
-            rel="noopener noreferrer" // حماية أمنية ضرورية مع target="_blank"
+            rel="noopener noreferrer" // حماية أمنية ضرورية  "
             initial={{ opacity: 0, x: 20 }}
             animate={{ opacity: 1, x: 0 }}
             className="group flex items-center gap-2 border border-white/20 hover:border-white/40 text-white px-5 py-2 rounded-lg text-sm font-medium transition-all hover:bg-white/5 cursor-pointer"

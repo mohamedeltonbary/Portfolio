@@ -57,7 +57,6 @@ const MarqueeRow: React.FC<MarqueeProps> = ({ items, direction }) => {
                 className="object-contain"
               />
             </div>
-            {/* النص هنا خليته أبيض علطول */}
             <span className="text-white font-semibold text-sm sm:text-base">
               {item.name}
             </span>
