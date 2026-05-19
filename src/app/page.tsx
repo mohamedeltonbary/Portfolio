@@ -1,4 +1,4 @@
-"use client"; // لازم نكتب دي فوق عشان نستخدم الـ useState والأنيميشن
+"use client"; 
 
 import React, { useState } from "react";
 import { AnimatePresence } from "framer-motion";
