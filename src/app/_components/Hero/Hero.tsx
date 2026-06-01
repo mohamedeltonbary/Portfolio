@@ -144,7 +144,7 @@ const Hero = () => {
             className="flex flex-wrap gap-5 items-center"
           >
             <a
-              href="#projects"
+              href="#showcase"
               className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3.5 rounded-xl font-bold flex items-center gap-2 transition-all transform hover:scale-[1.03] active:scale-95 shadow-lg shadow-blue-600/20"
             >
               View Projects <ArrowIcon />
@@ -217,10 +217,10 @@ const Hero = () => {
               transition={{ delay: 2, type: "spring" }} 
               className="absolute -bottom-2 -right-2 md:bottom-6 md:right-4 bg-[#0b1329]/90 backdrop-blur-md px-4 py-2.5 rounded-xl border border-white/10 shadow-2xl hidden sm:flex items-center gap-2"
             >
-              <span className="w-2.5 h-2.5 bg-cyan-400 rounded-full animate-ping" />
+              {/* <span className="w-2.5 h-2.5 bg-cyan-400 rounded-full animate-ping" />
               <span className="text-sm font-bold text-white tracking-wide">
                 Next.js 14 & MERN
-              </span>
+              </span> */}
             </motion.div>
           </motion.div>
         </motion.div>

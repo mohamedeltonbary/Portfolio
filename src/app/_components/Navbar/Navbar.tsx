@@ -72,7 +72,7 @@ const Navbar = () => {
         {/* 3. زرار الـ Resume على اليمين (Desktop) */}
         <div className="hidden md:block">
           <motion.a
-            href="/Mohamed_Eltonbary_Frontend_Developer.top.pdf" 
+            href="/Mohamed_ Eid Eltonbary_Front-End Developer_resume (2).pdf" 
             target="_blank"
             rel="noopener noreferrer" // حماية أمنية ضرورية  "
             initial={{ opacity: 0, x: 20 }}
