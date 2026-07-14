@@ -1,4 +1,4 @@
-"use client"; 
+"use client";
 
 import React, { useState } from "react";
 import { AnimatePresence } from "framer-motion";
@@ -15,6 +15,7 @@ export default function Home() {
 
   return (
     <>
+  
       {/* الـ AnimatePresence هي المسؤولة عن تشغيل أنيميشن الـ Exit لما الـ Preloader يختفي */}
       <AnimatePresence mode="wait">
         {isLoading && <Preloader onComplete={() => setIsLoading(false)} />}
